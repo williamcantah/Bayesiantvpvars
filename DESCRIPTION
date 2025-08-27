@@ -1,0 +1,42 @@
+Package: Bayesiantvpvars
+Title: Bayesian Time-Varying Parameter VARs with Stochastic Volatility
+Version: 0.0.0.9000
+Authors@R: 
+    c(person(given = "William Godfred", family = "Cantah",
+             email = "REPLACE_WITH_YOUR_EMAIL@ucc.edu.gh",
+             role = c("aut","cre")))
+Description: Estimation and analysis of Bayesian time-varying parameter vector
+    autoregressions (TVP-VARs) with stochastic volatility. Includes a wrapper around
+    the 'bvarsv' package for Primiceri (2005) TVP-SV models and a custom sampler
+    for the mixture-innovation TVP-VAR of Koop, Leon-González and Strachan (2009).
+    Provides time-varying impulse response functions (IRFs), forecast error variance
+    decompositions (FEVDs), plotting utilities, and data-preparation helpers supporting
+    weekly, monthly, quarterly, and annual frequencies with automatic handling.
+License: MIT + file LICENSE
+URL: https://github.com/REPLACE_ORG/Bayesiantvpvars
+BugReports: https://github.com/REPLACE_ORG/Bayesiantvpvars/issues
+Depends: R (>= 4.1)
+Imports: 
+    bvarsv,
+    Matrix,
+    MCMCpack,
+    dplyr,
+    ggplot2,
+    lubridate,
+    matrixStats,
+    mvtnorm,
+    scales,
+    tibble,
+    tidyr,
+    xts,
+    zoo
+Suggests: 
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0)
+Encoding: UTF-8
+Language: en-US
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Config/testthat/edition: 3
+VignetteBuilder: knitr
